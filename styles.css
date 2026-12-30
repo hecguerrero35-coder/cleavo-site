@@ -440,6 +440,13 @@ h3 {
   color: var(--muted);
 }
 
+.price s {
+  margin-left: 0.35rem;
+  color: var(--muted);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
 .package-note {
   margin: 0.2rem 0 0.6rem;
   color: var(--muted);

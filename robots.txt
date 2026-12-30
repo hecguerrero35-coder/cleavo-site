@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://cleavoai.com/sitemap.xml

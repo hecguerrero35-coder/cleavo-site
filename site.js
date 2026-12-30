@@ -47,6 +47,30 @@
     });
   }
 
+  var homeDeskForm = document.querySelector("#home-desk-form");
+  if (homeDeskForm) {
+    homeDeskForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (!homeDeskForm.elements.personalUse.checked) {
+        homeDeskForm.elements.personalUse.reportValidity();
+        return;
+      }
+      openEmail("Cleavo Home Desk", [
+        "Name: " + (homeDeskForm.elements.name.value || ""),
+        "Email: " + (homeDeskForm.elements.email.value || ""),
+        "Plan: " + (homeDeskForm.elements.plan.value || ""),
+        "This is for personal and household use only: yes",
+        "",
+        homeDeskForm.elements.message.value || ""
+      ]);
+      var status = document.querySelector("#home-desk-status");
+      if (status) {
+        status.hidden = false;
+        status.textContent = "Your email app should open with this note to cleavoai@gmail.com.";
+      }
+    });
+  }
+
   var supportForm = document.querySelector("#support-form");
   if (supportForm) {
     supportForm.addEventListener("submit", function (event) {
