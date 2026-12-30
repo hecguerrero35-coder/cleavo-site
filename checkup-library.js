@@ -1,0 +1,28 @@
+/* Editable workflow library. Change titles, tags, or industries here. */
+window.OWNERS_DESK_LIBRARY = [
+  { id: "inbox-triage", title: "Inbox triage drafts", tags: ["email"], industries: ["any"] },
+  { id: "appointment-reminders", title: "Appointment reminder drafts", tags: ["scheduling"], industries: ["any"] },
+  { id: "lead-replies", title: "Lead reply drafts", tags: ["email", "followups"], industries: ["trades", "real-estate", "fitness"] },
+  { id: "missing-docs", title: "Missing-document chase list", tags: ["followups", "docs"], industries: ["tax", "law"] },
+  { id: "client-followups", title: "Client follow-up drafts", tags: ["followups"], industries: ["any"] },
+  { id: "invoice-reminders", title: "Invoice reminder drafts", tags: ["invoicing"], industries: ["any"] },
+  { id: "meeting-notes", title: "Meeting notes to task list", tags: ["scheduling", "research"], industries: ["any"] },
+  { id: "faq-drafts", title: "Repeated-question answer drafts", tags: ["email"], industries: ["any"] },
+  { id: "social-drafts", title: "Social post drafts", tags: ["social"], industries: ["retail", "restaurant", "fitness", "real-estate"] },
+  { id: "research-brief", title: "Short research brief", tags: ["research"], industries: ["any"] },
+  { id: "quote-followup", title: "Quote follow-up drafts", tags: ["followups"], industries: ["trades", "retail"] },
+  { id: "job-booking", title: "Job booking checklist", tags: ["scheduling"], industries: ["trades"] },
+  { id: "tax-doc-request", title: "Tax document request list", tags: ["followups", "docs"], industries: ["tax"] },
+  { id: "receipt-chase", title: "Bookkeeping receipt chase", tags: ["followups", "docs"], industries: ["tax"] },
+  { id: "intake-summary", title: "New-client intake summary", tags: ["email", "research"], industries: ["law", "tax", "real-estate"] },
+  { id: "review-requests", title: "Review request drafts", tags: ["followups", "social"], industries: ["trades", "restaurant", "fitness", "retail"] },
+  { id: "owner-digest", title: "Weekly owner digest", tags: ["research", "email"], industries: ["any"] },
+  { id: "calendar-conflicts", title: "Calendar conflict check", tags: ["scheduling"], industries: ["any"] },
+  { id: "estimate-followup", title: "Estimate follow-up drafts", tags: ["followups", "invoicing"], industries: ["trades"] },
+  { id: "internal-faq", title: "Internal how-to answers", tags: ["research"], industries: ["any"] },
+  { id: "vendor-emails", title: "Vendor email drafts", tags: ["email"], industries: ["retail", "restaurant"] },
+  { id: "recurring-checklist", title: "Recurring task checklist", tags: ["scheduling"], industries: ["any"] },
+  { id: "call-summaries", title: "Call summary notes", tags: ["followups", "email"], industries: ["any"] },
+  { id: "content-ideas", title: "Weekly content idea list", tags: ["social"], industries: ["nonprofit", "retail", "fitness"] },
+  { id: "handoff-checklist", title: "Helper handoff checklist", tags: ["research"], industries: ["any"] }
+];

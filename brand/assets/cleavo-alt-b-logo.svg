@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-labelledby="title">
+  <title id="title">Cleavo alternate B, black and blue</title>
+  <g transform="translate(4 4)">
+    <rect width="64" height="64" rx="16" fill="#0B0D12"/>
+    <path d="M44.5 18.5A18 18 0 1 0 44.5 45.5" fill="none" stroke="#2F6BFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M47.2 27.2l1.7 3.4 3.7.4-2.8 2.5.8 3.6-3.4-1.9-3.4 1.9.8-3.6-2.8-2.5 3.7-.4z" fill="#2F6BFF"/>
+  </g>
+  <text x="84" y="46" fill="#0B0D12" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1.2">Cleavo</text>
+</svg>

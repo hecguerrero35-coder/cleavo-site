@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="A free 14-question AI checkup. Contact details and answers are saved so Cleavo can follow up about your results." />
+    <title>Free AI Checkup — Cleavo</title>
+    <link rel="canonical" href="https://cleavoai.com/checkup.html" />
+    <meta property="og:title" content="Free AI Checkup — Cleavo" />
+    <meta property="og:description" content="A free 14-question AI checkup. Contact details and answers are saved so Cleavo can follow up about your results." />
+    <meta property="og:url" content="https://cleavoai.com/checkup.html" />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="preview-banner" role="status">
+      <p>Preview for feedback: not yet open for business.</p>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <img src="brand/assets/cleavo-mark.svg" alt="" width="38" height="38" />
+          <span class="brand-text">
+            <span class="brand-name">Cleavo</span>
+            <span class="brand-place">@cleavoai · US, virtual by default</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <a class="btn header-cta" href="book.html" aria-label="Book a free 15-minute checkup">
+          <span class="cta-full">Book a free checkup</span>
+          <span class="cta-short" aria-hidden="true">Book</span>
+        </a>
+                <nav class="site-nav" id="site-nav" aria-label="Site">
+          <a href="index.html">Home</a>
+          <a href="index.html#how">How it works</a>
+          <a href="packages.html">Packages</a>
+          <a href="compare.html">Compare</a>
+          <a href="checkup.html" aria-current="page">Free AI Checkup</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="book.html">Book a checkup</a>
+          <a href="works-with.html">Works with the tools you already use</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="eyebrow">Free AI Checkup</p>
+          <h1>See where the week is going, before a 15-minute call.</h1>
+          <p class="lede">
+            Fourteen questions. A score from 0 to 100. Three workflows to set up
+            first. Before results, we ask for a way to contact you.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap two-col">
+          <div class="rubric">
+            <h2>How the score works</h2>
+            <ul class="plain-list">
+              <li><strong>Tools, 25 points.</strong> Business tools in use, up to 10 points, plus AI tools already in use, up to 15 points.</li>
+              <li><strong>Comfort, 30 points.</strong> Not comfortable 6, a little 14, comfortable 22, very comfortable 30.</li>
+              <li><strong>Time on repeatable tasks, 25 points.</strong> Based on the weekly hours you enter for email, scheduling, follow-ups, invoicing, social posts, and research.</li>
+              <li><strong>Pain points, 20 points.</strong> 4 points for each selected pain, up to 20.</li>
+            </ul>
+            <p>Levels: Exploring 0–24, Experimenting 25–49, Applying 50–74, Scaling 75–100.</p>
+            <p>Hours saved are an estimate: your own weekly hours times a savings rate for your level, capped at 50%.</p>
+          </div>
+          <div class="notice">
+            <h2>What you get</h2>
+            <ul class="plain-list">
+              <li>A score and level</li>
+              <li>Top 3 workflows from a 25-item library</li>
+              <li>A tool suggestion based on your stack</li>
+              <li>Privacy tips if you handle tax, legal, or health details</li>
+              <li>A printable result you can save as PDF</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="section section-alt">
+        <div class="wrap">
+          <form id="checkup-form">
+            <fieldset>
+              <legend>1. Industry</legend>
+              <label>What kind of work do you do?
+                <select name="industry" required>
+                  <option value="">Choose one</option>
+                  <option value="tax">Tax / bookkeeping</option>
+                  <option value="trades">Trades</option>
+                  <option value="law">Law</option>
+                  <option value="real-estate">Real estate</option>
+                  <option value="retail">Retail</option>
+                  <option value="restaurant">Restaurant</option>
+                  <option value="fitness">Fitness</option>
+                  <option value="nonprofit">Nonprofit / church</option>
+                  <option value="sales-consulting">Sales / Consulting</option>
+                </select>
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>2. Team size</legend>
+              <label>How many people do the daily work?
+                <select name="teamSize" required>
+                  <option value="">Choose one</option>
+                  <option value="1">Just me</option>
+                  <option value="2">2 people</option>
+                  <option value="3-5">3–5 people</option>
+                  <option value="6+">6 or more</option>
+                </select>
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>3. Tools in use</legend>
+              <label class="choice"><input type="checkbox" name="stack" value="workspace" /> Google Workspace</label>
+              <label class="choice"><input type="checkbox" name="stack" value="m365" /> Microsoft 365</label>
+              <label class="choice"><input type="checkbox" name="stack" value="quickbooks" /> QuickBooks</label>
+              <label class="choice"><input type="checkbox" name="stack" value="crm" /> CRM</label>
+              <label class="choice"><input type="checkbox" name="stack" value="scheduling" /> Scheduling tool</label>
+            </fieldset>
+            <fieldset>
+              <legend>4. AI tools in use</legend>
+              <label class="choice"><input type="checkbox" name="aiTools" value="chatgpt" /> ChatGPT</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="copilot" /> Copilot</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="gemini" /> Gemini</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="claude" /> Claude</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="grok" /> Grok</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="none" /> None</label>
+            </fieldset>
+            <fieldset>
+              <legend>5–10. Weekly hours on repeatable work</legend>
+              <div class="hours-grid">
+                <label>5. Email <input type="number" name="hoursEmail" min="0" max="40" step="0.5" value="0" /></label>
+                <label>6. Scheduling <input type="number" name="hoursScheduling" min="0" max="40" step="0.5" value="0" /></label>
+                <label>7. Follow-ups / document chasing <input type="number" name="hoursFollowups" min="0" max="40" step="0.5" value="0" /></label>
+                <label>8. Invoicing reminders <input type="number" name="hoursInvoicing" min="0" max="40" step="0.5" value="0" /></label>
+                <label>9. Social posts <input type="number" name="hoursSocial" min="0" max="40" step="0.5" value="0" /></label>
+                <label>10. Research <input type="number" name="hoursResearch" min="0" max="40" step="0.5" value="0" /></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>11. Pain points</legend>
+              <label class="choice"><input type="checkbox" name="pains" value="email" /> Email</label>
+              <label class="choice"><input type="checkbox" name="pains" value="scheduling" /> Scheduling</label>
+              <label class="choice"><input type="checkbox" name="pains" value="followups" /> Follow-ups</label>
+              <label class="choice"><input type="checkbox" name="pains" value="docs" /> Document chasing</label>
+              <label class="choice"><input type="checkbox" name="pains" value="invoicing" /> Invoicing reminders</label>
+              <label class="choice"><input type="checkbox" name="pains" value="social" /> Social posts</label>
+              <label class="choice"><input type="checkbox" name="pains" value="research" /> Research</label>
+            </fieldset>
+            <fieldset>
+              <legend>12. Comfort with AI</legend>
+              <label class="choice"><input type="radio" name="comfort" value="none" required /> Not comfortable</label>
+              <label class="choice"><input type="radio" name="comfort" value="little" /> A little comfortable</label>
+              <label class="choice"><input type="radio" name="comfort" value="comfortable" /> Comfortable</label>
+              <label class="choice"><input type="radio" name="comfort" value="very" /> Very comfortable</label>
+            </fieldset>
+            <fieldset>
+              <legend>13. Sensitive data</legend>
+              <label class="choice"><input type="checkbox" name="sensitive" value="tax" /> Tax</label>
+              <label class="choice"><input type="checkbox" name="sensitive" value="legal" /> Legal</label>
+              <label class="choice"><input type="checkbox" name="sensitive" value="health" /> Health</label>
+              <label class="choice"><input type="checkbox" name="sensitive" value="none" /> None of these</label>
+            </fieldset>
+            <fieldset>
+              <legend>14. What would you do with time back?</legend>
+              <label class="choice"><input type="checkbox" name="timeBack" value="client work" /> More client work</label>
+              <label class="choice"><input type="checkbox" name="timeBack" value="sales" /> Sales and new jobs</label>
+              <label class="choice"><input type="checkbox" name="timeBack" value="admin catch-up" /> Catch up on admin</label>
+              <label class="choice"><input type="checkbox" name="timeBack" value="family or rest" /> Family or rest</label>
+            </fieldset>
+            <fieldset id="lead-capture">
+              <legend>Before your results</legend>
+              <label>Name (optional) <input type="text" name="leadName" autocomplete="name" maxlength="120" /></label>
+              <label>Business name (optional) <input type="text" name="businessName" autocomplete="organization" maxlength="120" /></label>
+              <label>Email <input type="email" name="leadEmail" autocomplete="email" maxlength="160" /></label>
+              <label>Phone <input type="tel" name="leadPhone" autocomplete="tel" maxlength="40" /></label>
+              <label class="hp" aria-hidden="true">Company website <input type="text" name="companyWebsite" tabindex="-1" autocomplete="off" /></label>
+              <p class="fine-print">Enter an email or a phone number. One is required.</p>
+              <label class="choice"><input type="checkbox" name="leadConsent" value="yes" required /> Cleavo may contact me about my results. No spam; reply STOP or 'no thanks' anytime.</label>
+            </fieldset>
+            <button class="btn" type="submit">See my results</button>
+            <p class="fine-print" id="lead-status" hidden></p>
+            <p class="fine-print">We save your contact details, industry, answers, and score so Cleavo can follow up about your results. We do not sell this information. See <a href="privacy.html">Privacy</a>.</p>
+          </form>
+          <section class="results hidden" id="checkup-results" aria-live="polite"></section>
+        </div>
+      </section>
+
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p><strong>Cleavo</strong> · @cleavoai · US, virtual by default</p>
+          <p>Preview for feedback. Not yet open for business. No analytics or tracking on this site.</p>
+          <div class="ways-to-pay ways-to-pay-footer">
+  <p class="ways-label">Ways to pay</p>
+  <ul class="pay-logos">
+    <li><img src="brand/assets/pay/visa.svg" alt="Visa" width="36" height="24"></li>
+    <li><img src="brand/assets/pay/mastercard.svg" alt="Mastercard" width="36" height="24"></li>
+    <li><img src="brand/assets/pay/american-express.svg" alt="American Express" width="36" height="24"></li>
+    <li><img src="brand/assets/pay/discover.svg" alt="Discover" width="36" height="24"></li>
+    <li><img src="brand/assets/pay/apple-pay.svg" alt="Apple Pay" width="36" height="24"></li>
+    <li><img src="brand/assets/pay/google-pay.svg" alt="Google Pay" width="36" height="24"></li>
+    <li class="pay-generic"><img src="brand/assets/pay/bank-transfer.svg" alt="Bank transfer" width="36" height="24"><span>Bank transfer</span></li>
+    <li class="pay-generic"><img src="brand/assets/pay/check.svg" alt="Check" width="36" height="24"><span>Check</span></li>
+  </ul>
+  <p class="fine-print">We're not taking payments yet. When we open, we'll accept cards, Apple Pay, Google Pay, bank transfer and checks.</p>
+</div>
+                    <nav class="footer-nav" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="index.html#how">How it works</a>
+            <a href="packages.html">Packages</a>
+            <a href="compare.html">Compare</a>
+            <a href="checkup.html">Free AI Checkup</a>
+            <a href="index.html#faq">FAQ</a>
+            <a href="book.html">Book a checkup</a>
+            <a href="demo-payment/">Sample payment</a>
+            <a href="works-with.html">Works with the tools you already use</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="brand/">Brand</a>
+          </nav>
+        </div>
+        <section aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <p>Email <a href="mailto:cleavoai@gmail.com">cleavoai@gmail.com</a></p>
+          <p><a href="https://x.com/Cleavoai">Or message us on X</a></p>
+        </section>
+      </div>
+    </footer>
+    <script src="pricing.js"></script>
+    <script src="site.js"></script>
+    <script src="checkup-library.js"></script>
+    <script src="checkup.js"></script>
+  </body>
+</html>

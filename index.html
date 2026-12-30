@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="AI that handles your business. Emails answered, reminders sent, calendar kept, numbers explained, running in your own accounts. We set up your own AI and teach you to use it. Preview for feedback." />
+    <title>Cleavo — AI that handles your business</title>
+    <link rel="canonical" href="https://cleavoai.com/" />
+    <meta property="og:title" content="Cleavo — AI that handles your business" />
+    <meta property="og:description" content="AI that handles your business. Emails answered, reminders sent, calendar kept, numbers explained, running in your own accounts. We set up your own AI and teach you to use it. Preview for feedback." />
+    <meta property="og:url" content="https://cleavoai.com/" />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="preview-banner" role="status">
+      <p>Preview for feedback: not yet open for business.</p>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <img src="brand/assets/cleavo-mark.svg" alt="" width="38" height="38" />
+          <span class="brand-text">
+            <span class="brand-name">Cleavo</span>
+            <span class="brand-place">@cleavoai · US, virtual by default</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <a class="btn header-cta" href="book.html" aria-label="Book a free 15-minute checkup">
+          <span class="cta-full">Book a free checkup</span>
+          <span class="cta-short" aria-hidden="true">Book</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Site">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="#how">How it works</a>
+          <a href="packages.html">Packages</a>
+          <a href="compare.html">Compare</a>
+          <a href="checkup.html">Free AI Checkup</a>
+          <a href="#faq">FAQ</a>
+          <a href="book.html">Book a checkup</a>
+          <a href="works-with.html">Works with the tools you already use</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+      </div>
+      <nav class="jump-nav" aria-label="On this page">
+        <div class="wrap jump-nav-inner">
+          <a href="#services">Services</a>
+          <a href="#how">How it works</a>
+          <a href="#packages">Packages</a>
+          <a href="#compare">Compare</a>
+          <a href="#why">Why Cleavo</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero fit-hero" aria-labelledby="hero-title">
+        <div class="wrap fit-hero-inner">
+          <h1 id="hero-title">AI that handles your business.</h1>
+          <p class="position-line">Emails answered, reminders sent, calendar kept, numbers explained, running in your own accounts. We set up your own AI and teach you to use it.</p>
+          <p class="lede">Take the free AI checkup. We'll show your score, three workflows to set up first, and a package that fits.</p>
+          <form id="checkup-form" data-stepped="true">
+            <p class="checkup-progress" id="checkup-progress">Question 1 of 10</p>
+            <fieldset>
+              <legend>1. Industry</legend>
+              <label>What kind of work do you do?
+                <select name="industry" required>
+                  <option value="">Choose one</option>
+                  <option value="tax">Tax / bookkeeping</option>
+                  <option value="trades">Trades</option>
+                  <option value="law">Law</option>
+                  <option value="real-estate">Real estate</option>
+                  <option value="retail">Retail</option>
+                  <option value="restaurant">Restaurant</option>
+                  <option value="fitness">Fitness</option>
+                  <option value="nonprofit">Nonprofit / church</option>
+                  <option value="sales-consulting">Sales / Consulting</option>
+                </select>
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>2. Team size</legend>
+              <label>How many people do the daily work?
+                <select name="teamSize" required>
+                  <option value="">Choose one</option>
+                  <option value="1">Just me</option>
+                  <option value="2">2 people</option>
+                  <option value="3-5">3–5 people</option>
+                  <option value="6+">6 or more</option>
+                </select>
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>3. Tools in use</legend>
+              <label class="choice"><input type="checkbox" name="stack" value="workspace" /> Google Workspace</label>
+              <label class="choice"><input type="checkbox" name="stack" value="m365" /> Microsoft 365</label>
+              <label class="choice"><input type="checkbox" name="stack" value="quickbooks" /> QuickBooks</label>
+              <label class="choice"><input type="checkbox" name="stack" value="crm" /> CRM</label>
+              <label class="choice"><input type="checkbox" name="stack" value="scheduling" /> Scheduling tool</label>
+            </fieldset>
+            <fieldset>
+              <legend>4. AI tools in use</legend>
+              <label class="choice"><input type="checkbox" name="aiTools" value="chatgpt" /> ChatGPT</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="copilot" /> Copilot</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="gemini" /> Gemini</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="claude" /> Claude</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="grok" /> Grok</label>
+              <label class="choice"><input type="checkbox" name="aiTools" value="none" /> None</label>
+            </fieldset>
+            <fieldset>
+              <legend>5–10. Weekly hours on repeatable work</legend>
+              <div class="hours-grid">
+                <label>5. Email <input type="number" name="hoursEmail" min="0" max="40" step="0.5" value="0" /></label>
+                <label>6. Scheduling <input type="number" name="hoursScheduling" min="0" max="40" step="0.5" value="0" /></label>
+                <label>7. Follow-ups / document chasing <input type="number" name="hoursFollowups" min="0" max="40" step="0.5" value="0" /></label>
+                <label>8. Invoicing reminders <input type="number" name="hoursInvoicing" min="0" max="40" step="0.5" value="0" /></label>
+                <label>9. Social posts <input type="number" name="hoursSocial" min="0" max="40" step="0.5" value="0" /></label>
+                <label>10. Research <input type="number" name="hoursResearch" min="0" max="40" step="0.5" value="0" /></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>11. Pain points</legend>
+              <label class="choice"><input type="checkbox" name="pains" value="email" /> Email</label>
+              <label class="choice"><input type="checkbox" name="pains" value="scheduling" /> Scheduling</label>
+              <label class="choice"><input type="checkbox" name="pains" value="followups" /> Follow-ups</label>
+              <label class="choice"><input type="checkbox" name="pains" value="docs" /> Document chasing</label>
+              <label class="choice"><input type="checkbox" name="pains" value="invoicing" /> Invoicing reminders</label>
+              <label class="choice"><input type="checkbox" name="pains" value="social" /> Social posts</label>
+              <label class="choice"><input type="checkbox" name="pains" value="research" /> Research</label>
+            </fieldset>
+            <fieldset>
+              <legend>12. Comfort with AI</legend>
+              <label class="choice"><input type="radio" name="comfort" value="none" required /> Not comfortable</label>
+              <label class="choice"><input type="radio" name="comfort" value="little" /> A little comfortable</label>
+              <label class="choice"><input type="radio" name="comfort" value="comfortable" /> Comfortable</label>
+              <label class="choice"><input type="radio" name="comfort" value="very" /> Very comfortable</label>
+            </fieldset>
+            <fieldset>
+              <legend>13. Sensitive data</legend>
+              <label class="choice"><input type="checkbox" name="sensitive" value="tax" /> Tax</label>
+              <label class="choice"><input type="checkbox" name="sensitive" value="legal" /> Legal</label>
+              <label class="choice"><input type="checkbox" name="sensitive" value="health" /> Health</label>
+              <label class="choice"><input type="checkbox" name="sensitive" value="none" /> None of these</label>
+            </fieldset>
+            <fieldset>
+              <legend>14. What would you do with time back?</legend>
+              <label class="choice"><input type="checkbox" name="timeBack" value="client work" /> More client work</label>
+              <label class="choice"><input type="checkbox" name="timeBack" value="sales" /> Sales and new jobs</label>
+              <label class="choice"><input type="checkbox" name="timeBack" value="admin catch-up" /> Catch up on admin</label>
+              <label class="choice"><input type="checkbox" name="timeBack" value="family or rest" /> Family or rest</label>
+            </fieldset>
+            <fieldset id="lead-capture">
+              <legend>Before your results</legend>
+              <label>Name (optional) <input type="text" name="leadName" autocomplete="name" maxlength="120" /></label>
+              <label>Business name (optional) <input type="text" name="businessName" autocomplete="organization" maxlength="120" /></label>
+              <label>Email <input type="email" name="leadEmail" autocomplete="email" maxlength="160" /></label>
+              <label>Phone <input type="tel" name="leadPhone" autocomplete="tel" maxlength="40" /></label>
+              <label class="hp" aria-hidden="true">Company website <input type="text" name="companyWebsite" tabindex="-1" autocomplete="off" /></label>
+              <p class="fine-print">Enter an email or a phone number. One is required.</p>
+              <label class="choice"><input type="checkbox" name="leadConsent" value="yes" required /> Cleavo may contact me about my results. No spam; reply STOP or 'no thanks' anytime.</label>
+            </fieldset>
+            <div class="button-row">
+              <button class="btn btn-ghost" type="button" id="checkup-back" hidden>Back</button>
+              <button class="btn" type="button" id="checkup-next">Next</button>
+              <button class="btn" type="submit" id="checkup-submit" hidden>See my results</button>
+            </div>
+            <p class="fine-print" id="lead-status" hidden></p>
+            <p class="fine-print">We save your contact details, industry, answers, and score so Cleavo can follow up about your results. We do not sell this information. See <a href="privacy.html">Privacy</a>.</p>
+          </form>
+          <section class="results hidden" id="checkup-results" aria-live="polite"></section>
+          <noscript><p><a href="checkup.html">Open the free AI checkup</a></p></noscript>
+        </div>
+      </section>
+      <section class="section section-alt" id="your-ai" aria-labelledby="your-ai-title">
+        <div class="wrap wrap-narrow">
+          <p class="eyebrow">Your setup</p>
+          <h2 id="your-ai-title">Your accounts, your AI</h2>
+          <p>Automations run in your own Google or Microsoft accounts, using your own AI: Gemini, Copilot, ChatGPT, Claude, or Grok business plans. Basic sorting, reminders, and calendar work needs no paid AI.</p>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="start-title">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Cleavo · @cleavoai</p>
+            <h2>Set up in the tools you already use, then kept working.</h2>
+            <ul class="plain-list">
+              <li>Small businesses across the US</li>
+              <li>Virtual by default</li>
+              <li>In-person setup in the Memphis area</li>
+              <li>Free checkup: 15 minutes</li>
+            </ul>
+          </div>
+          <aside class="hero-card" aria-labelledby="start-title">
+            <p class="card-kicker">Start here</p>
+            <h2 id="start-title">Free 15-minute checkup</h2>
+            <p>A free 15-minute call to see whether inbox, reminders, calendar, or reporting is taking the most time.</p>
+            <a class="btn btn-block" href="mailto:cleavoai@gmail.com?subject=Cleavo%20free%2015-minute%20call">Email Cleavo for a free 15-minute call</a>
+            <p class="fine-print"><a href="https://x.com/Cleavoai">Or message us on X</a></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Six things Cleavo sets up.</h2>
+          <p class="section-lede">Inbox, reminders, calendar, and the numbers behind the work.</p>
+          <div class="card-grid">
+            <article class="card"><h3>Email and inbox automation</h3><p>Sorting, drafted replies, and follow-ups, ready for your review.</p></article>
+            <article class="card"><h3>Reminders</h3><p>Customer, payment, appointment, and renewal reminders.</p></article>
+            <article class="card"><h3>Automatic calendar updates</h3><p>Bookings land on the calendar, plus reschedules and team schedules.</p></article>
+            <article class="card"><h3>Data analytics</h3><p>Simple dashboards from your own sheets, CRM, or job software.</p></article>
+            <article class="card"><h3>Data advisory</h3><p>What the numbers mean, and what to change.</p></article>
+            <article class="card"><h3>Forecasting</h3><p>Cash flow, demand, and seasonal job forecasts.</p></article>
+          </div>
+          <p class="fine-print">Also available: missed-call and quote follow-up.</p>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="wrap wrap-narrow">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Six steps from checkup to Care.</h2>
+          <div class="accordion">
+            <details>
+              <summary>1. Free checkup call (15 min)</summary>
+              <p>A free 15-minute call to see whether inbox, reminders, calendar, or reporting is taking the most time.</p>
+            </details>
+            <details>
+              <summary>2. Quote &amp; 50% deposit</summary>
+              <p>You get a quote. Starter and Standard start with a 50% deposit.</p>
+            </details>
+            <details>
+              <summary>3. Copy the template into your own account</summary>
+              <p>We send you a template you copy into your own account, then walk you through switching it on in a short screen share. You never share passwords, and if we need to tweak something, you share only that one file.</p>
+            </details>
+            <details>
+              <summary>4. We build and test it on practice data first</summary>
+              <p>We try the inbox, reminder, calendar, or reporting setup on practice data before you rely on it.</p>
+            </details>
+            <details>
+              <summary>5. Handoff: walkthrough video + you approve it live, final 50%</summary>
+              <p>You get a walkthrough video and approve the work live. The final 50% is due at handoff for Starter and Standard.</p>
+            </details>
+            <details>
+              <summary>6. Monthly checkup (Care)</summary>
+              <p>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive.</p>
+            </details>
+          </div>
+          <div class="accordion" id="after">
+            <details>
+              <summary>After your checkup</summary>
+              <p>You receive the checkup results: score, level, three workflows, and the estimated hours back. Paid work starts only after a fixed quote and, for Starter and Standard, a 50% deposit. The payment page on this site is a demo only.</p>
+              <p>We start from a setup we've prepared and tested, then adjust it to your business.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="packages" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">A clear ladder, starting free.</h2>
+          <p class="section-lede">Open a package to see what is included. Full pricing, including Home Desk, is on the packages page.</p>
+          <p class="founding-note" data-copy="founding">Founding client pricing — first 10 clients</p>
+          <div class="package-grid">
+            <article class="package">
+              <h3>Free checkup</h3>
+              <p class="price"><span data-price="checkup">$0</span></p>
+              <details>
+                <summary>What's included</summary>
+                <p>15-minute call to see which inbox, reminder, calendar, or reporting fix comes first.</p>
+              </details>
+            </article>
+            <article class="package">
+              <h3>Quick Fix</h3>
+              <p class="price"><span data-price="quick">$149</span></p>
+              <p class="package-note" data-copy="quick-note">Credited toward Starter</p>
+              <details>
+                <summary>What's included</summary>
+                <p>One automation, such as inbox sorting, a reminder, or a calendar update. Credited toward Starter if you upgrade.</p>
+              </details>
+            </article>
+            <article class="package">
+              <h3>Consulting review</h3>
+              <p class="price"><span data-price="consult">$299</span></p>
+              <p class="package-note" data-copy="consult-line">Consulting review — $299: a call, a look at your setup and a written 90-day plan. Fully credited toward any build booked within 30 days.</p>
+            </article>
+            <article class="package">
+              <h3>Starter</h3>
+              <p class="price"><span data-price="starter">$350</span></p>
+              <details>
+                <summary>What's included</summary>
+                <p>Up to 2 automations for inbox, reminders, calendar, or a simple dashboard. 50% deposit, 50% at handoff.</p>
+              </details>
+            </article>
+            <article class="package">
+              <h3>Standard</h3>
+              <p class="price"><span data-price="standard">$750</span></p>
+              <p class="package-note" data-copy="standard-once-note">or 3×$250</p>
+              <details>
+                <summary>What's included</summary>
+                <p>Up to 5 automations on one process, such as inbox and follow-ups, reminders, calendar updates, or reporting. 50% deposit, 50% at handoff.</p>
+              </details>
+            </article>
+            <article class="package">
+              <h3>Care</h3>
+              <p class="price"><span data-price="care">$150</span> <small>/mo</small></p>
+              <p class="package-note">Alerts, fixes, one small improvement, and a monthly hours-saved report</p>
+              <details>
+                <summary>What's included</summary>
+                <p>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive.</p>
+              </details>
+            </article>
+          </div>
+          <h3>Home Desk</h3>
+          <div class="package-grid">
+            <article class="package">
+              <h3>Home Desk Basic</h3>
+              <p class="price"><span data-price="home-basic">$99</span> <small>setup</small></p>
+              <p class="package-note" data-copy="home-upkeep-note">+ optional $29/mo upkeep</p>
+              <details>
+                <summary>What's included</summary>
+                <p data-copy="home-basic-includes">inbox cleanup + family calendar</p>
+              </details>
+            </article>
+            <article class="package">
+              <h3>Home Desk Full</h3>
+              <p class="price"><span data-price="home-full">$149</span> <small>setup</small></p>
+              <p class="package-note" data-copy="home-upkeep-note">+ optional $29/mo upkeep</p>
+              <details>
+                <summary>What's included</summary>
+                <p data-copy="home-full-includes">inbox, family calendar, bills sheet and docs folder</p>
+              </details>
+            </article>
+          </div>
+          <article class="package addon-card">
+            <p class="eyebrow">Optional add-on</p>
+            <h3>AI training for you and your team</h3>
+            <p class="price price-soon">Pricing coming soon</p>
+          </article>
+          <p class="fine-print">Your own software and AI plan costs aren't included in our prices. Most clients spend about $0–30 a month on their own automation tool (estimate). Busier shops with AI steps can run about $60–100 a month.</p>
+          <div class="ways-to-pay">
+            <p class="ways-label">Ways to pay</p>
+            <ul class="pay-logos">
+              <li><img src="brand/assets/pay/visa.svg" alt="Visa" width="42" height="28"></li>
+              <li><img src="brand/assets/pay/mastercard.svg" alt="Mastercard" width="42" height="28"></li>
+              <li><img src="brand/assets/pay/american-express.svg" alt="American Express" width="42" height="28"></li>
+              <li><img src="brand/assets/pay/discover.svg" alt="Discover" width="42" height="28"></li>
+              <li><img src="brand/assets/pay/apple-pay.svg" alt="Apple Pay" width="42" height="28"></li>
+              <li><img src="brand/assets/pay/google-pay.svg" alt="Google Pay" width="42" height="28"></li>
+              <li class="pay-generic"><img src="brand/assets/pay/bank-transfer.svg" alt="Bank transfer" width="42" height="28"><span>Bank transfer</span></li>
+              <li class="pay-generic"><img src="brand/assets/pay/check.svg" alt="Check" width="42" height="28"><span>Check</span></li>
+            </ul>
+            <p class="fine-print">We're not taking payments yet. When we open, we'll accept cards, Apple Pay, Google Pay, bank transfer and checks.</p>
+          </div>
+          <p class="button-row"><a class="btn" href="packages.html">See packages and find your fit</a></p>
+        </div>
+      </section>
+
+      <section class="section" id="compare" aria-labelledby="compare-title">
+        <div class="wrap">
+          <p class="eyebrow">Compare</p>
+          <h2 id="compare-title">You don't need another app. You need it done.</h2>
+          <p class="section-lede">See how Cleavo compares on inbox, reminders, calendar updates, dashboards, advisory, and forecasts.</p>
+          <p class="button-row"><a class="btn btn-ghost" href="compare.html">Open the comparison table</a></p>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="why" aria-labelledby="why-title">
+        <div class="wrap">
+          <p class="eyebrow">Why Cleavo</p>
+          <h2 id="why-title">Why not just use an app or ChatGPT?</h2>
+          <p class="section-lede">Apps and chatbots hand you a tool and a blank screen. We hand you a finished, tested result and keep it working.</p>
+          <div class="card-grid">
+            <article class="card"><h3>Your accounts stay yours</h3><p>Your data stays in your own accounts. We keep notes about your setup, not copies of your data. You copy our template into your own account. No passwords shared.</p></article>
+            <article class="card"><h3>No paid AI required</h3><p>For the basics: sorting, reminders, and calendar work need no paid AI. Our setups run on tools you already have: Gmail, Google Sheets and Calendar, your Jobber or Housecall Pro automations, and free tiers of Zapier or Make. Drafting and data features use your own AI plan or a capped API key, billed to you.</p></article>
+            <article class="card"><h3>Your OK first</h3><p>Customer messages wait for your approval. Anything sent automatically is only what you choose to turn on.</p></article>
+            <article class="card"><h3>Virtual by default</h3><p>We serve small businesses across the US. In-person setup is available in the Memphis area.</p></article>
+          </div>
+          <p class="button-row"><a class="btn btn-ghost" href="works-with.html">See the platforms we set up</a></p>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap wrap-narrow">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Straight answers.</h2>
+          <div class="faq-list accordion">
+            <details><summary>What does Cleavo do?</summary><p>We set up AI for email and inbox automation, reminders, automatic calendar updates, simple dashboards, data advisory, and forecasting, inside the tools you already use. Missed-call and quote follow-up is also available. Then we show you how to use the setup and keep it working.</p></details>
+            <details><summary>How is this different from an AI app or ChatGPT?</summary><p>Those are tools you set up and maintain yourself. We do the setup, test it, train you, and fix it when something changes.</p></details>
+            <details><summary>Do you need my passwords?</summary><p>No. We share a template you copy into your own account, and if we need to tweak something you share only that one file with us. Your data stays in your own accounts. We keep notes about your setup, not copies of your data.</p></details>
+            <details><summary>Do I need a paid AI plan?</summary><p>Not for the basics. Sorting, reminders, and calendar work need no paid AI. Drafting and data features use your own AI plan or a capped API key, billed to you.</p></details>
+            <details><summary>Do I need to pay for AI?</summary><p>Basics need nothing extra. Drafting and data features use your own AI plan or a capped API key, billed to you. Most clients spend about $0–30 a month on their own automation tool (estimate). Busier shops with AI steps can run about $60–100 a month.</p></details>
+            <details><summary>Will it message my customers without asking?</summary><p>Customer messages wait for your approval. Anything sent automatically is only what you choose to turn on.</p></details>
+            <details><summary>Do you work in person?</summary><p>Virtual by default, across the US. In-person setup is available in the Memphis area.</p></details>
+            <details><summary>What tools do you work with?</summary><p>Common ones include Gmail and Google Workspace, Google Calendar, Google Sheets and Forms, and QuickBooks. If you use something else, ask us.</p></details>
+            <details><summary>What's the difference between the packages?</summary><p data-copy="packages-answer">Free checkup. Quick Fix is $149, credited toward Starter. Consulting review — $299: a call, a look at your setup and a written 90-day plan. Fully credited toward any build booked within 30 days. Starter is $350. Standard is $750 or 3×$250. Care is $150/mo. We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive. Home Desk Basic is $99 setup: inbox cleanup + family calendar. Home Desk Full is $149 setup: inbox, family calendar, bills sheet and docs folder. Both Home Desk options have optional $29/mo upkeep.</p></details>
+            <details><summary>Why pay monthly for Care?</summary><p>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive. Care is optional, and you can cancel anytime.</p></details>
+            <details><summary>Do you offer something for personal or family use?</summary><p data-copy="home-answer">Yes. Home Desk Basic is $99 setup: inbox cleanup + family calendar. Home Desk Full is $149 setup: inbox, family calendar, bills sheet and docs folder. Both have optional $29/mo upkeep.</p></details>
+            <details><summary>How long does setup take?</summary><p>We build and test on practice data first. At handoff you get a walkthrough video and approve the work live.</p></details>
+            <details><summary>How do I pay?</summary><p>Starter and Standard use a 50% deposit to start and 50% at handoff. We're not taking payments yet. When we open, we'll accept cards, Apple Pay, Google Pay, bank transfer and checks.</p></details>
+            <details><summary>What if it doesn't work for me?</summary><p>We test everything with you before handoff and fix anything that isn't working right.</p></details>
+            <details><summary>Is this site open for business?</summary><p>No. This is a preview for feedback. It is not yet open for business.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="pilot" aria-labelledby="pilot-title">
+        <div class="wrap">
+          <p class="eyebrow">Pilot program</p>
+          <div class="pilot-strip">
+            <p>Now taking 3 founding pilot small businesses in January 2027: free or discounted setup in exchange for 30 days of before-and-after numbers and an honest review.</p>
+            <p class="button-row"><a class="btn" href="mailto:cleavoai@gmail.com?subject=Cleavo%20founding%20pilot">Email Cleavo about the pilot</a></p>
+          </div>
+          <h2 id="pilot-title">Results from our first pilot clients coming soon.</h2>
+          <p class="section-lede">This preview does not include testimonials or results figures.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p><strong>Cleavo</strong> · @cleavoai · US, virtual by default</p>
+          <p>Preview for feedback. Not yet open for business. No analytics or tracking on this site.</p>
+          <div class="ways-to-pay ways-to-pay-footer">
+            <p class="ways-label">Ways to pay</p>
+            <ul class="pay-logos">
+              <li><img src="brand/assets/pay/visa.svg" alt="Visa" width="36" height="24"></li>
+              <li><img src="brand/assets/pay/mastercard.svg" alt="Mastercard" width="36" height="24"></li>
+              <li><img src="brand/assets/pay/american-express.svg" alt="American Express" width="36" height="24"></li>
+              <li><img src="brand/assets/pay/discover.svg" alt="Discover" width="36" height="24"></li>
+              <li><img src="brand/assets/pay/apple-pay.svg" alt="Apple Pay" width="36" height="24"></li>
+              <li><img src="brand/assets/pay/google-pay.svg" alt="Google Pay" width="36" height="24"></li>
+              <li class="pay-generic"><img src="brand/assets/pay/bank-transfer.svg" alt="Bank transfer" width="36" height="24"><span>Bank transfer</span></li>
+              <li class="pay-generic"><img src="brand/assets/pay/check.svg" alt="Check" width="36" height="24"><span>Check</span></li>
+            </ul>
+            <p class="fine-print">We're not taking payments yet. When we open, we'll accept cards, Apple Pay, Google Pay, bank transfer and checks.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="#how">How it works</a>
+            <a href="packages.html">Packages</a>
+            <a href="compare.html">Compare</a>
+            <a href="checkup.html">Free AI Checkup</a>
+            <a href="#faq">FAQ</a>
+            <a href="book.html">Book a checkup</a>
+            <a href="demo-payment/">Sample payment</a>
+            <a href="works-with.html">Works with the tools you already use</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="brand/">Brand</a>
+          </nav>
+        </div>
+        <section aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <p>Email <a href="mailto:cleavoai@gmail.com">cleavoai@gmail.com</a></p>
+          <p><a href="https://x.com/Cleavoai">Or message us on X</a></p>
+        </section>
+      </div>
+    </footer>
+    <script src="pricing.js"></script>
+    <script src="site.js"></script>
+    <script src="checkup-library.js"></script>
+    <script src="checkup.js"></script>
+  </body>
+</html>
