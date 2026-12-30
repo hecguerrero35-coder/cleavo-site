@@ -1,9 +1,5 @@
 name: decode-binaries
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/decode-binaries.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,11 +12,12 @@ jobs:
         run: |
           set -e
           for f in brand/assets/cleavo-logo.png brand/assets/cleavo-mark.png brand-assets/fonts/Inter-Bold.ttf brand-assets/fonts/Inter-Regular.ttf brand-assets/fonts/Inter-SemiBold.ttf brand-assets/fonts/NotoSerif-Bold.ttf brand-assets/fonts/NotoSerif-Regular.ttf; do
-            if head -c 8 "$f" | grep -qE '^(iVBOR|AAEAAA|AAEAAB|dHJ1ZQ|T1RUTw)'; then
-              base64 -d "$f" > "$f.bin" && mv "$f.bin" "$f"
+            if grep -qI . "$f" && base64 -d "$f" > "$f.bin" 2>/dev/null; then
+              mv "$f.bin" "$f"
               echo "decoded $f"
             else
-              echo "already binary or unknown $f"
+              rm -f "$f.bin"
+              echo "left as is $f"
             fi
             ls -l "$f"; file "$f"
           done
@@ -31,4 +28,5 @@ jobs:
           git add -A
           git diff --cached --quiet && echo "nothing to commit" && exit 0
           git commit -m "Decode binary assets to raw bytes"
+          git pull --rebase origin main
           git push
