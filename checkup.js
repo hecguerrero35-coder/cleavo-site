@@ -153,7 +153,8 @@
       pains: selectedValues("pains"),
       comfort: radioValue("comfort"),
       sensitive: selectedValues("sensitive"),
-      timeBack: selectedValues("timeBack")
+      timeBack: selectedValues("timeBack"),
+      businessUse: radioValue("businessUse")
     };
   }
 
@@ -251,6 +252,7 @@
       "<p><strong>Suggested starting tool:</strong> " +
       escapeHtml(scored.tool) +
       "</p>" +
+      useBlock(answers) +
       packageBlock(answers, scored) +
       "<p><strong>What you would do with time back:</strong> " +
       timeBack +
@@ -330,24 +332,51 @@
     }
   }
 
+  function useBlock(answers) {
+    if (answers.businessUse === "no") {
+      return (
+        '<div class="notice"><h3>Personal or household use</h3><p>Home Desk is OK for this setup. For personal and household use. Running a business? See business plans.</p><p><a href="home-desk.html">See Home Desk</a></p></div>'
+      );
+    }
+    return (
+      '<div class="notice"><h3>Business plans</h3><p>Yes means this setup uses business plans.</p><p><a href="packages.html">See business plans</a></p></div>'
+    );
+  }
+
   function packageBlock(answers, scored) {
     var pricing = window.CLEAVO_PRICING;
     if (!pricing) return "";
+    if (answers.businessUse === "no") {
+      return (
+        '<div class="notice"><h3>A package that fits</h3><p><strong>Home Desk</strong></p><p>Basic ' +
+        escapeHtml(pricing.money(pricing.homeBasic.amount)) +
+        " or Full " +
+        escapeHtml(pricing.money(pricing.homeFull.amount)) +
+        ". Optional " +
+        escapeHtml(pricing.money(pricing.homeBasic.upkeep)) +
+        '/mo for fixes.</p><p><a href="home-desk.html">See Home Desk</a></p></div>'
+      );
+    }
     var choice = pricing.standard;
-    var price = pricing.money(pricing.standard.amount);
+    var price = "from " + pricing.money(pricing.standard.amount);
+    var regular = "from " + pricing.money(pricing.standard.regular);
     if (scored.totalHours <= 5 && answers.pains.length <= 2) {
       choice = pricing.quick;
       price = pricing.money(pricing.quick.amount);
+      regular = pricing.money(pricing.quick.regular);
     } else if (scored.totalHours <= 14) {
       choice = pricing.starter;
       price = pricing.money(pricing.starter.amount);
+      regular = pricing.money(pricing.starter.regular);
     }
     return (
       '<div class="notice"><h3>A package that fits</h3><p><strong>' +
       escapeHtml(choice.name) +
       "</strong> · " +
       escapeHtml(price) +
-      "</p><p>" +
+      " <s>" +
+      escapeHtml(regular) +
+      "</s>, founding price, first 5 clients</p><p>" +
       escapeHtml(choice.why || "") +
       '</p><p><a href="packages.html">See packages</a></p></div>'
     );
@@ -436,6 +465,11 @@
     event.preventDefault();
     if (stepped && stepIndex !== steps.length - 1) return;
     if (!form.reportValidity()) return;
+    var answersReady = collectAnswers();
+    if (answersReady.businessUse !== "yes" && answersReady.businessUse !== "no") {
+      showStatus("Say whether any part of this setup will be used for work or a business.", true);
+      return;
+    }
     var contact = contactPayload();
     if (contact.error) {
       showStatus(contact.error, true);

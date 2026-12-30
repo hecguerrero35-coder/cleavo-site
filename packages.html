@@ -3,14 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" data-price-meta="packages" content="Cleavo pricing: free checkup, Quick Fix $149, Consulting review $299, Starter $350, Standard $750, Care $150 a month, Home Desk Basic $99, and Home Desk Full $149." />
-    <title>Packages — Cleavo</title>
-    <link rel="canonical" href="https://cleavoai.com/packages.html" />
+    <meta name="description" data-price-meta="packages" content="Cleavo pricing: free checkup, First Automation $99, Business Setup $249, Care $99 a month. Bigger builds quoted after the checkup." />
+        <link rel="canonical" href="https://cleavoai.com/packages.html" />
     <meta property="og:title" content="Packages — Cleavo" />
-    <meta property="og:description" content="Cleavo pricing: free checkup, Quick Fix $149, Consulting review $299, Starter $350, Standard $750, Care $150 a month, Home Desk Basic $99, and Home Desk Full $149." />
+    <meta property="og:description" content="Cleavo pricing: free checkup, First Automation $99, Business Setup $249, Care $99 a month. Bigger builds quoted after the checkup." />
     <meta property="og:url" content="https://cleavoai.com/packages.html" />
     <meta property="og:type" content="website" />
-
+    <title>Packages — Cleavo</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -51,8 +50,8 @@
       <section class="page-hero">
         <div class="wrap">
           <p class="eyebrow">Packages</p>
-          <h1>Clear prices, starting with a free checkup.</h1>
-          <p class="lede">Inbox, reminders, calendar updates, dashboards, advisory, and forecasts. Scope is set after the free 15-minute checkup. Starter and Standard use a 50% deposit, with 50% due at handoff.</p>
+          <h1>Fix one thing, from $99</h1>
+          <p class="lede">Inbox, reminders, calendar updates, dashboards, advisory, and forecasts. Scope is set after the free 15-minute checkup. Business Setup and bigger builds use a 50% deposit, with 50% due at handoff. No refunds after purchase.</p>
         </div>
       </section>
       <section class="section" id="fit">
@@ -65,17 +64,13 @@
       </section>
       <section class="section section-alt" id="plans">
         <div class="wrap">
-          <div class="tab-row" role="tablist" aria-label="Package type">
-            <button class="tab" type="button" role="tab" id="tab-business" aria-controls="panel-business" aria-selected="true">Business</button>
-            <button class="tab" type="button" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="false" tabindex="-1">Home Desk</button>
-          </div>
           <div class="tab-row" role="tablist" aria-label="How you pay" id="billing-tabs">
             <button class="tab" type="button" role="tab" id="tab-once" aria-controls="panel-business" aria-selected="true">One-time</button>
             <button class="tab" type="button" role="tab" id="tab-monthly" aria-controls="panel-business" aria-selected="false" tabindex="-1">Monthly</button>
           </div>
 
-          <div id="panel-business" role="tabpanel" aria-labelledby="tab-business">
-            <p class="founding-note" data-copy="founding">Founding client pricing — first 10 clients</p>
+          <div id="panel-business">
+            <p class="founding-note" data-copy="founding">Founding price, first 5 clients</p>
             <div class="package-grid" data-billing-view="once">
               <article class="package" id="pkg-checkup">
                 <h2>Free checkup</h2>
@@ -90,97 +85,61 @@
                 <a class="btn btn-ghost btn-block" href="book.html">Book a free checkup</a>
               </article>
               <article class="package" id="pkg-quick">
-                <h2>Quick Fix</h2>
-                <p class="price"><span data-price="quick">$149</span></p>
-                <p class="package-note" data-copy="quick-note">Credited toward Starter</p>
+                <h2>First Automation</h2>
+                <p class="price"><span data-price="quick">$99</span> <s data-price="quick-regular">$179</s></p>
+                <p class="package-note">founding price, first 5 clients</p>
+                <p class="package-note" data-copy="quick-note">Credited toward Business Setup within 30 days</p>
                 <details>
                   <summary>What's included</summary>
                   <ul>
-                    <li>One automation, such as inbox sorting, a reminder, or a calendar update</li>
-                    <li>Credited toward Starter if you upgrade</li>
+                    <li>Fix one thing, such as inbox sorting, a reminder, or a calendar update</li>
+                    <li>Credited toward Business Setup within 30 days</li>
                   </ul>
                 </details>
-                <a class="btn btn-ghost btn-block" href="book.html">Book a free checkup</a>
-              </article>
-              <article class="package" id="pkg-consult">
-                <h2>Consulting review</h2>
-                <p class="price"><span data-price="consult">$299</span></p>
-                <p class="package-note" data-copy="consult-line">Consulting review — $299: a call, a look at your setup and a written 90-day plan. Fully credited toward any build booked within 30 days.</p>
                 <a class="btn btn-ghost btn-block" href="book.html">Book a free checkup</a>
               </article>
               <article class="package" id="pkg-starter">
-                <h2>Starter</h2>
-                <p class="price"><span data-price="starter">$350</span></p>
+                <h2>Business Setup</h2>
+                <p class="price price-once"><span data-price="starter">$249</span> <s data-price="starter-regular">$379</s></p>
+                <p class="price price-monthly" hidden><span data-price="starter-monthly">$89</span> <small>/ payment, 3 payments</small></p>
+                <p class="package-note">founding price, first 5 clients</p>
+                <p class="package-note price-once" data-copy="starter-once-note">or 3 payments of $89</p>
+                <p class="package-note price-monthly" hidden data-copy="starter-monthly-note">$249 founding price, or 3 payments of $89</p>
                 <details>
                   <summary>What's included</summary>
                   <ul>
-                    <li>Up to 2 automations</li>
                     <li>Inbox, reminders, calendar, or a simple dashboard</li>
                     <li>50% deposit, 50% at handoff</li>
-                  </ul>
-                </details>
-                <a class="btn btn-block" href="book.html">Book a free checkup</a>
-              </article>
-              <article class="package" id="pkg-standard">
-                <h2>Standard</h2>
-                <p class="price price-once"><span data-price="standard">$750</span></p>
-                <p class="price price-monthly" hidden><span data-price="standard-monthly">$250</span> <small>/ month, 3 payments</small></p>
-                <p class="package-note price-once" data-copy="standard-once-note">or 3×$250</p>
-                <p class="package-note price-monthly" hidden data-copy="standard-monthly-note">Same $750 total, paid as 3 monthly payments of $250</p>
-                <details>
-                  <summary>What's included</summary>
-                  <ul>
-                    <li>Up to 5 automations on one inbox, reminder, calendar, or reporting process</li>
-                    <li>50% deposit, 50% at handoff</li>
+                    <li>No refunds after purchase</li>
                   </ul>
                 </details>
                 <a class="btn btn-block" href="book.html">Book a free checkup</a>
               </article>
               <article class="package" id="pkg-care">
                 <h2>Care</h2>
-                <p class="price"><span data-price="care">$150</span> <small>/mo</small></p>
-                <p class="package-note">Alerts, fixes, one small improvement, and a monthly hours-saved report</p>
+                <p class="price"><span data-price="care">$99</span> <s data-price="care-regular">$129</s> <small>/mo</small></p>
+                <p class="package-note">founding price, first 5 clients. Locked for 12 months.</p>
+                <p class="package-note">We keep it running</p>
                 <details>
                   <summary>What's included</summary>
                   <ul>
                     <li>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report</li>
                     <li>Every automation logs to a health sheet in your own Drive</li>
+                    <li>Cancel anytime; Care stops at the end of the paid month</li>
                   </ul>
                 </details>
                 <a class="btn btn-ghost btn-block" href="support.html">See support and Care</a>
               </article>
             </div>
-            <p class="fine-print billing-note" id="billing-note">Quick Fix, Consulting review, and Starter are one-time. Standard can be paid once or as 3 monthly payments of $250. Care is monthly.</p>
+            <p class="fine-print billing-note" id="billing-note">First Automation and Business Setup are one-time. Business Setup can also be paid as 3 payments of $89. Care is monthly. Bigger builds are quoted after the checkup.</p>
           </div>
 
-          <div id="panel-home" role="tabpanel" aria-labelledby="tab-home" hidden>
-            <div class="package-grid">
-              <article class="package" id="pkg-home-basic">
-                <p class="eyebrow">Personal</p>
-                <h2>Home Desk Basic</h2>
-                <p class="price price-once"><span data-price="home-basic">$99</span> <small>setup</small></p>
-                <p class="price price-monthly" hidden><span data-price="home-upkeep">$29</span> <small>/ month, optional</small></p>
-                <p class="package-note price-once" data-copy="home-upkeep-note">+ optional $29/mo upkeep</p>
-                <p class="package-note price-monthly" hidden data-copy="home-basic-monthly-note">$99 setup, then optional $29/month upkeep</p>
-                <details open>
-                  <summary>What's included</summary>
-                  <p data-copy="home-basic-includes">inbox cleanup + family calendar</p>
-                </details>
-              </article>
-              <article class="package" id="pkg-home-full">
-                <p class="eyebrow">Personal</p>
-                <h2>Home Desk Full</h2>
-                <p class="price price-once"><span data-price="home-full">$149</span> <small>setup</small></p>
-                <p class="price price-monthly" hidden><span data-price="home-upkeep">$29</span> <small>/ month, optional</small></p>
-                <p class="package-note price-once" data-copy="home-upkeep-note">+ optional $29/mo upkeep</p>
-                <p class="package-note price-monthly" hidden data-copy="home-full-monthly-note">$149 setup, then optional $29/month upkeep</p>
-                <details open>
-                  <summary>What's included</summary>
-                  <p data-copy="home-full-includes">inbox, family calendar, bills sheet and docs folder</p>
-                </details>
-              </article>
-            </div>
-          </div>
+          <article class="package addon-card">
+            <p class="eyebrow">When you're ready for more</p>
+            <h2>Bigger builds</h2>
+            <p>Quoted after the checkup. Founding <span data-price="standard">from $499</span>, regular <s data-price="standard-regular">from $699</s>. Not a fixed price. 50% deposit, 50% at handoff. No refunds after purchase.</p>
+          </article>
+          <p class="fine-print">Personal or household setup? <a href="home-desk.html">See Home Desk</a>.</p>
 
           <article class="package addon-card">
             <p class="eyebrow">Optional add-on</p>
@@ -232,6 +191,7 @@
             <a href="index.html">Home</a>
             <a href="index.html#how">How it works</a>
             <a href="packages.html">Packages</a>
+            <a href="home-desk.html">Home Desk</a>
             <a href="compare.html">Compare</a>
             <a href="checkup.html">Free AI Checkup</a>
             <a href="index.html#faq">FAQ</a>

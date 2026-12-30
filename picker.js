@@ -9,46 +9,48 @@
     quick: {
       name: pricing.quick.name,
       price: pricing.money(pricing.quick.amount),
-      why: pricing.quick.why
-    },
-    consult: {
-      name: pricing.consult.name,
-      price: pricing.money(pricing.consult.amount),
-      why: pricing.consult.detail
+      regular: pricing.money(pricing.quick.regular),
+      why: pricing.quick.why,
+      href: "book.html",
+      cta: "Book a free checkup"
     },
     starter: {
       name: pricing.starter.name,
       price: pricing.money(pricing.starter.amount),
-      why: pricing.starter.why
+      regular: pricing.money(pricing.starter.regular),
+      why: pricing.starter.why,
+      href: "book.html",
+      cta: "Book a free checkup"
     },
     standard: {
       name: pricing.standard.name,
-      price: pricing.money(pricing.standard.amount),
-      why: pricing.standard.why
+      price: "from " + pricing.money(pricing.standard.amount),
+      regular: "from " + pricing.money(pricing.standard.regular),
+      why: pricing.standard.why,
+      href: "book.html",
+      cta: "Book a free checkup"
     },
     care: {
       name: pricing.care.name,
       price: pricing.money(pricing.care.amount) + " / month",
-      why: pricing.care.why
+      regular: pricing.money(pricing.care.regular) + " / month",
+      why: pricing.care.why,
+      href: "support.html",
+      cta: "See support and Care"
     },
-    homeBasic: {
-      name: pricing.homeBasic.name,
-      price: pricing.money(pricing.homeBasic.amount) + " setup",
-      why: pricing.homeBasic.why
-    },
-    homeFull: {
-      name: pricing.homeFull.name,
-      price: pricing.money(pricing.homeFull.amount) + " setup",
-      why: pricing.homeFull.why
+    home: {
+      name: "Home Desk",
+      price: "See Home Desk",
+      why: "For personal and household use. Running a business? See business plans.",
+      href: "home-desk.html",
+      cta: "Open Home Desk"
     }
   };
 
   function recommend(answers) {
-    if (answers.who === "home" && answers.homePlan === "basic") return "homeBasic";
-    if (answers.who === "home" && answers.homePlan === "full") return "homeFull";
+    if (answers.who === "home") return "home";
     if (answers.help === "care") return "care";
     if (answers.scope === "quick") return "quick";
-    if (answers.scope === "consult") return "consult";
     if (answers.scope === "starter") return "starter";
     if (answers.scope === "standard") return "standard";
     return null;
@@ -66,16 +68,6 @@
         ]
       }
     ];
-    if (answers.who === "home") {
-      steps.push({
-        key: "homePlan",
-        prompt: "Which Home Desk?",
-        options: [
-          { value: "basic", label: pricing.homeBasic.name },
-          { value: "full", label: pricing.homeFull.name }
-        ]
-      });
-    }
     if (answers.who === "business" || answers.who === "sales-consulting") {
       steps.push({
         key: "help",
@@ -91,10 +83,9 @@
         key: "scope",
         prompt: "How much should we fix?",
         options: [
-          { value: "quick", label: "One automation" },
-          { value: "consult", label: "A consulting review" },
-          { value: "starter", label: "One problem" },
-          { value: "standard", label: "One whole process" }
+          { value: "quick", label: "Fix one thing" },
+          { value: "starter", label: "Business Setup" },
+          { value: "standard", label: "A bigger build, quoted after the checkup" }
         ]
       });
     }
@@ -129,9 +120,12 @@
         var pack = packages[key];
         html += '<div class="fit-result" role="status">';
         html += "<h2>" + pack.name + "</h2>";
-        html += '<p class="price"><span>' + pack.price + "</span></p>";
+        html += '<p class="price"><span>' + pack.price + "</span>";
+        if (pack.regular) html += " <s>" + pack.regular + "</s>";
+        html += "</p>";
+        if (pack.regular) html += "<p>founding price, first 5 clients</p>";
         html += "<p>" + pack.why + "</p>";
-        html += '<p class="button-row"><a class="btn" href="book.html">Book a free checkup</a></p>';
+        html += '<p class="button-row"><a class="btn" href="' + pack.href + '">' + pack.cta + "</a></p>";
         html += '<p><a href="' + packagesHref + '">See all packages</a></p>';
         html += "</div>";
         html += '<button class="fit-back" type="button">Back</button>';
@@ -167,9 +161,6 @@
         if (step.key === "who" && answers.who === "home") {
           answers.help = null;
           answers.scope = null;
-        }
-        if (step.key === "who" && answers.who !== "home") {
-          answers.homePlan = null;
         }
         if (step.key === "help" && answers.help === "care") answers.scope = null;
         var nextSteps = stepsFor(answers);

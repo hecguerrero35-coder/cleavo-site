@@ -4,13 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="AI that handles your business. Emails answered, reminders sent, calendar kept, numbers explained, running in your own accounts. We set up your own AI and teach you to use it. Preview for feedback." />
-    <title>Cleavo — AI that handles your business</title>
-    <link rel="canonical" href="https://cleavoai.com/" />
+        <link rel="canonical" href="https://cleavoai.com/" />
     <meta property="og:title" content="Cleavo — AI that handles your business" />
     <meta property="og:description" content="AI that handles your business. Emails answered, reminders sent, calendar kept, numbers explained, running in your own accounts. We set up your own AI and teach you to use it. Preview for feedback." />
     <meta property="og:url" content="https://cleavoai.com/" />
     <meta property="og:type" content="website" />
-
+    <title>Cleavo — AI that handles your business</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -63,8 +62,9 @@
           <h1 id="hero-title">AI that handles your business.</h1>
           <p class="position-line">Emails answered, reminders sent, calendar kept, numbers explained, running in your own accounts. We set up your own AI and teach you to use it.</p>
           <p class="lede">Take the free AI checkup. We'll show your score, three workflows to set up first, and a package that fits.</p>
+          <p class="button-row"><a class="btn" href="packages.html">Fix one thing, from $99</a></p>
           <form id="checkup-form" data-stepped="true">
-            <p class="checkup-progress" id="checkup-progress">Question 1 of 10</p>
+            <p class="checkup-progress" id="checkup-progress">Question 1 of 11</p>
             <fieldset>
               <legend>1. Industry</legend>
               <label>What kind of work do you do?
@@ -153,6 +153,12 @@
               <label class="choice"><input type="checkbox" name="timeBack" value="admin catch-up" /> Catch up on admin</label>
               <label class="choice"><input type="checkbox" name="timeBack" value="family or rest" /> Family or rest</label>
             </fieldset>
+            <fieldset>
+              <legend>15. Business use</legend>
+              <p>Will any part of this setup be used for work, a business, a side business, rentals you manage, or customers, clients or staff?</p>
+              <label class="choice"><input type="radio" name="businessUse" value="yes" required /> Yes</label>
+              <label class="choice"><input type="radio" name="businessUse" value="no" /> No</label>
+            </fieldset>
             <fieldset id="lead-capture">
               <legend>Before your results</legend>
               <label>Name (optional) <input type="text" name="leadName" autocomplete="name" maxlength="120" /></label>
@@ -232,7 +238,7 @@
             </details>
             <details>
               <summary>2. Quote &amp; 50% deposit</summary>
-              <p>You get a quote. Starter and Standard start with a 50% deposit.</p>
+              <p>You get a quote. Business Setup and bigger builds start with a 50% deposit. No refunds after purchase.</p>
             </details>
             <details>
               <summary>3. Copy the template into your own account</summary>
@@ -244,7 +250,7 @@
             </details>
             <details>
               <summary>5. Handoff: walkthrough video + you approve it live, final 50%</summary>
-              <p>You get a walkthrough video and approve the work live. The final 50% is due at handoff for Starter and Standard.</p>
+              <p>You get a walkthrough video and approve the work live. The final 50% is due at handoff for Business Setup and bigger builds.</p>
             </details>
             <details>
               <summary>6. Monthly checkup (Care)</summary>
@@ -254,7 +260,7 @@
           <div class="accordion" id="after">
             <details>
               <summary>After your checkup</summary>
-              <p>You receive the checkup results: score, level, three workflows, and the estimated hours back. Paid work starts only after a fixed quote and, for Starter and Standard, a 50% deposit. The payment page on this site is a demo only.</p>
+              <p>You receive the checkup results: score, level, three workflows, and the estimated hours back. Paid work starts only after a quote and, for Business Setup and bigger builds, a 50% deposit. No refunds after purchase. The payment page on this site is a demo only.</p>
               <p>We start from a setup we've prepared and tested, then adjust it to your business.</p>
             </details>
           </div>
@@ -264,9 +270,9 @@
       <section class="section section-alt" id="packages" aria-labelledby="pricing-title">
         <div class="wrap">
           <p class="eyebrow">Pricing</p>
-          <h2 id="pricing-title">A clear ladder, starting free.</h2>
-          <p class="section-lede">Open a package to see what is included. Full pricing, including Home Desk, is on the packages page.</p>
-          <p class="founding-note" data-copy="founding">Founding client pricing — first 10 clients</p>
+          <h2 id="pricing-title">Fix one thing, from $99</h2>
+          <p class="section-lede">Start with one fix. When you're ready for more, Business Setup and bigger builds are there.</p>
+          <p class="founding-note" data-copy="founding">Founding price, first 5 clients</p>
           <div class="package-grid">
             <article class="package">
               <h3>Free checkup</h3>
@@ -277,67 +283,42 @@
               </details>
             </article>
             <article class="package">
-              <h3>Quick Fix</h3>
-              <p class="price"><span data-price="quick">$149</span></p>
-              <p class="package-note" data-copy="quick-note">Credited toward Starter</p>
+              <h3>First Automation</h3>
+              <p class="price"><span data-price="quick">$99</span> <s data-price="quick-regular">$179</s></p>
+              <p class="package-note">founding price, first 5 clients</p>
+              <p class="package-note" data-copy="quick-note">Credited toward Business Setup within 30 days</p>
               <details>
                 <summary>What's included</summary>
-                <p>One automation, such as inbox sorting, a reminder, or a calendar update. Credited toward Starter if you upgrade.</p>
+                <p>Fix one thing, such as inbox sorting, a reminder, or a calendar update. Credited toward Business Setup within 30 days.</p>
               </details>
             </article>
             <article class="package">
-              <h3>Consulting review</h3>
-              <p class="price"><span data-price="consult">$299</span></p>
-              <p class="package-note" data-copy="consult-line">Consulting review — $299: a call, a look at your setup and a written 90-day plan. Fully credited toward any build booked within 30 days.</p>
-            </article>
-            <article class="package">
-              <h3>Starter</h3>
-              <p class="price"><span data-price="starter">$350</span></p>
+              <h3>Business Setup</h3>
+              <p class="price"><span data-price="starter">$249</span> <s data-price="starter-regular">$379</s></p>
+              <p class="package-note">founding price, first 5 clients</p>
+              <p class="package-note" data-copy="starter-once-note">or 3 payments of $89</p>
               <details>
                 <summary>What's included</summary>
-                <p>Up to 2 automations for inbox, reminders, calendar, or a simple dashboard. 50% deposit, 50% at handoff.</p>
-              </details>
-            </article>
-            <article class="package">
-              <h3>Standard</h3>
-              <p class="price"><span data-price="standard">$750</span></p>
-              <p class="package-note" data-copy="standard-once-note">or 3×$250</p>
-              <details>
-                <summary>What's included</summary>
-                <p>Up to 5 automations on one process, such as inbox and follow-ups, reminders, calendar updates, or reporting. 50% deposit, 50% at handoff.</p>
+                <p>Inbox, reminders, calendar, or a simple dashboard. 50% deposit, 50% at handoff. No refunds after purchase.</p>
               </details>
             </article>
             <article class="package">
               <h3>Care</h3>
-              <p class="price"><span data-price="care">$150</span> <small>/mo</small></p>
-              <p class="package-note">Alerts, fixes, one small improvement, and a monthly hours-saved report</p>
+              <p class="price"><span data-price="care">$99</span> <s data-price="care-regular">$129</s> <small>/mo</small></p>
+              <p class="package-note">founding price, first 5 clients. Locked for 12 months.</p>
+              <p class="package-note">We keep it running</p>
               <details>
                 <summary>What's included</summary>
-                <p>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive.</p>
+                <p>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive. Cancel anytime; Care stops at the end of the paid month.</p>
               </details>
             </article>
           </div>
-          <h3>Home Desk</h3>
-          <div class="package-grid">
-            <article class="package">
-              <h3>Home Desk Basic</h3>
-              <p class="price"><span data-price="home-basic">$99</span> <small>setup</small></p>
-              <p class="package-note" data-copy="home-upkeep-note">+ optional $29/mo upkeep</p>
-              <details>
-                <summary>What's included</summary>
-                <p data-copy="home-basic-includes">inbox cleanup + family calendar</p>
-              </details>
-            </article>
-            <article class="package">
-              <h3>Home Desk Full</h3>
-              <p class="price"><span data-price="home-full">$149</span> <small>setup</small></p>
-              <p class="package-note" data-copy="home-upkeep-note">+ optional $29/mo upkeep</p>
-              <details>
-                <summary>What's included</summary>
-                <p data-copy="home-full-includes">inbox, family calendar, bills sheet and docs folder</p>
-              </details>
-            </article>
-          </div>
+          <article class="package addon-card">
+            <p class="eyebrow">When you're ready for more</p>
+            <h3>Bigger builds</h3>
+            <p>Quoted after the checkup. Founding <span data-price="standard">from $499</span>, regular <s data-price="standard-regular">from $699</s>. Not a fixed price.</p>
+          </article>
+          <p class="fine-print">Personal or household setup? <a href="home-desk.html">See Home Desk</a>.</p>
           <article class="package addon-card">
             <p class="eyebrow">Optional add-on</p>
             <h3>AI training for you and your team</h3>
@@ -399,11 +380,11 @@
             <details><summary>Will it message my customers without asking?</summary><p>Customer messages wait for your approval. Anything sent automatically is only what you choose to turn on.</p></details>
             <details><summary>Do you work in person?</summary><p>Virtual by default, across the US. In-person setup is available in the Memphis area.</p></details>
             <details><summary>What tools do you work with?</summary><p>Common ones include Gmail and Google Workspace, Google Calendar, Google Sheets and Forms, and QuickBooks. If you use something else, ask us.</p></details>
-            <details><summary>What's the difference between the packages?</summary><p data-copy="packages-answer">Free checkup. Quick Fix is $149, credited toward Starter. Consulting review — $299: a call, a look at your setup and a written 90-day plan. Fully credited toward any build booked within 30 days. Starter is $350. Standard is $750 or 3×$250. Care is $150/mo. We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive. Home Desk Basic is $99 setup: inbox cleanup + family calendar. Home Desk Full is $149 setup: inbox, family calendar, bills sheet and docs folder. Both Home Desk options have optional $29/mo upkeep.</p></details>
-            <details><summary>Why pay monthly for Care?</summary><p>We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive. Care is optional, and you can cancel anytime.</p></details>
-            <details><summary>Do you offer something for personal or family use?</summary><p data-copy="home-answer">Yes. Home Desk Basic is $99 setup: inbox cleanup + family calendar. Home Desk Full is $149 setup: inbox, family calendar, bills sheet and docs folder. Both have optional $29/mo upkeep.</p></details>
+            <details><summary>What's the difference between the packages?</summary><p data-copy="packages-answer">Free 15-minute checkup. First Automation is $99, regular $179, founding price for the first 5 clients, credited toward Business Setup within 30 days. Business Setup is $249 or 3 payments of $89, regular $379. Care is $99/mo locked for 12 months, regular $129/mo. We keep it running. Cancel anytime; it stops at the end of the paid month. Bigger builds are quoted after the checkup, founding from $499, regular from $699. Business Setup and bigger builds use a 50% deposit. No refunds after purchase. You pay your own tool costs, about $0–30 a month (estimate).</p></details>
+            <details><summary>Why pay monthly for Care?</summary><p>We keep it running. We get alerted if something breaks, fix it, make one small improvement each month, and send you a monthly hours-saved report. Every automation logs to a health sheet in your own Drive. Care is $99/mo locked for 12 months, regular $129/mo. Cancel anytime; it stops at the end of the paid month.</p></details>
+            <details><summary>Do you offer something for personal or family use?</summary><p data-copy="home-answer">Yes. Home Desk is on its own page, for personal and household use. Basic is $99: personal inbox + family calendar. Full is $199: personal inbox, family calendar, household bills, and personal docs. Both have optional $29/mo for fixes. The full Home Desk fee is credited toward a business plan within 12 months.</p></details>
             <details><summary>How long does setup take?</summary><p>We build and test on practice data first. At handoff you get a walkthrough video and approve the work live.</p></details>
-            <details><summary>How do I pay?</summary><p>Starter and Standard use a 50% deposit to start and 50% at handoff. We're not taking payments yet. When we open, we'll accept cards, Apple Pay, Google Pay, bank transfer and checks.</p></details>
+            <details><summary>How do I pay?</summary><p>Business Setup and bigger builds use a 50% deposit to start and 50% at handoff. No refunds after purchase. We're not taking payments yet. When we open, we'll accept cards, Apple Pay, Google Pay, bank transfer and checks.</p></details>
             <details><summary>What if it doesn't work for me?</summary><p>We test everything with you before handoff and fix anything that isn't working right.</p></details>
             <details><summary>Is this site open for business?</summary><p>No. This is a preview for feedback. It is not yet open for business.</p></details>
           </div>
@@ -445,6 +426,7 @@
             <a href="index.html">Home</a>
             <a href="#how">How it works</a>
             <a href="packages.html">Packages</a>
+            <a href="home-desk.html">Home Desk</a>
             <a href="compare.html">Compare</a>
             <a href="checkup.html">Free AI Checkup</a>
             <a href="#faq">FAQ</a>
