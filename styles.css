@@ -104,14 +104,14 @@ a {
 .preview-banner {
   background: #151922;
   color: #f4f6fa;
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 0.85rem;
+  font-weight: 400;
 }
 
 .preview-banner p {
   width: min(calc(100% - 2rem), var(--wrap));
   margin: 0 auto;
-  padding: 0.7rem 0;
+  padding: 0.4rem 0;
 }
 
 .site-header {

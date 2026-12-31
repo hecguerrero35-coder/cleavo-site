@@ -267,7 +267,7 @@
         : "<p>No sensitive-data category was selected. Still review drafts before anything is sent.</p>") +
       '<p class="fine-print">Your contact details, answers, and score were saved so Cleavo can follow up about these results.</p>' +
       '<div class="button-row no-print"><button class="btn" type="button" id="print-results">Print or save as PDF</button>' +
-      '<a class="btn" href="mailto:cleavoai@gmail.com?subject=Cleavo%20free%2015-minute%20call">Email Cleavo for a free 15-minute call</a>' +
+      '<a class="btn" href="mailto:hello@cleavoai.com?subject=Cleavo%20free%2015-minute%20call">Email Cleavo for a free 15-minute call</a>' +
       '<a class="btn btn-ghost" href="index.html#after">See what happens after the checkup</a></div>';
 
     var printButton = document.querySelector("#print-results");

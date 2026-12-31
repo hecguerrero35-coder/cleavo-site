@@ -23,7 +23,7 @@
   function openEmail(subject, lines) {
     var body = lines.filter(Boolean).join("\n");
     window.location.href =
-      "mailto:cleavoai@gmail.com?subject=" +
+      "mailto:hello@cleavoai.com?subject=" +
       encodeURIComponent(subject) +
       "&body=" +
       encodeURIComponent(body);
@@ -42,7 +42,7 @@
       var status = document.querySelector("#interest-status");
       if (status) {
         status.hidden = false;
-        status.textContent = "Your email app should open with this note to cleavoai@gmail.com.";
+        status.textContent = "Your email app should open with this note to hello@cleavoai.com.";
       }
     });
   }
@@ -66,7 +66,7 @@
       var status = document.querySelector("#home-desk-status");
       if (status) {
         status.hidden = false;
-        status.textContent = "Your email app should open with this note to cleavoai@gmail.com.";
+        status.textContent = "Your email app should open with this note to hello@cleavoai.com.";
       }
     });
   }
@@ -84,7 +84,7 @@
       var status = document.querySelector("#support-status");
       if (status) {
         status.hidden = false;
-        status.textContent = "Your email app should open with this note to cleavoai@gmail.com.";
+        status.textContent = "Your email app should open with this note to hello@cleavoai.com.";
       }
     });
   }
